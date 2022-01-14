@@ -45,12 +45,12 @@ Welcome to the ABetterU-I wiki!
 
 **Expected/anticipated architecture:**
 
-*Anticipated Risks (Engineering Challenges, etc.)
-*Complexity in the UI (TBD)
-*Legal and social issues
-*Potential threats to exposure of PHI (Personal Health Information) / HIPAA (if any)
-*Initial plans for first release, tool setup, etc.
-*Database: Firebase
-*Scrum related items: Github 
-*Web application: Angular
+* Anticipated Risks (Engineering Challenges, etc.)
+* Complexity in the UI (TBD)
+* Legal and social issues
+* Potential threats to exposure of PHI (Personal Health Information) / HIPAA (if any)
+* Initial plans for first release, tool setup, etc.
+* Database: Firebase
+* Scrum related items: Github 
+* Web application: Angular
 
