@@ -43,4 +43,14 @@ Welcome to the ABetterU-I wiki!
 * Week 10 - Train the team supposed to use the product
 * Week 11- Demo
 
+**Expected/anticipated architecture:**
+
+Anticipated Risks (Engineering Challenges, etc.)
+Complexity in the UI (TBD)
+Legal and social issues
+Potential threats to exposure of PHI (Personal Health Information) / HIPAA (if any)
+Initial plans for first release, tool setup, etc.
+Database: Firebase
+Scrum related items: Github 
+Web application: Angular
 
