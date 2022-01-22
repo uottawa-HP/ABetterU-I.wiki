@@ -1,4 +1,4 @@
-### Meeting 1/Interview with Jennifer and Jaclyne January 13th, 2022 
+### Initial Interview with Jennifer and Jaclyne January 13th, 2022 
 * Introduction
 * Description and overview of the project 
 * Brief explanation on data format and their current data storing method
