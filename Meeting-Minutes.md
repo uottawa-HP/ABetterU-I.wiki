@@ -22,4 +22,10 @@
 * Discussed Firebase as a database tool and possibility of creating an gmail admin account for future access 
 * Discussed a timeline for project and interviews for requirements elicitation  
 * Discussed project roles
+
+### Meeting 3 with Jennifer, Jaclyne, Gianne and Stacey February 4th, 2022
+*Discussed different features of the web application that the clients would like to have available 
+*Discussed upcoming interviews with key people from the Health and Wellness sector
+*Discussed about potential people who will be using the web application
+
  
