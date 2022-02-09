@@ -27,5 +27,8 @@
 * Discussed different features of the web application that the clients would like to have available 
 * Discussed upcoming interviews with key people from the Health and Wellness sector
 * Discussed about potential people who will be using the web application
+* Discussed requirements from a Admin user such as adding a metrics on most viewed resources and comment options in the database. 
+
+
 
  
