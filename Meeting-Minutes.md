@@ -30,5 +30,13 @@
 * Discussed requirements from a Admin user such as adding a metrics on most viewed resources and comment options in the database. 
 
 
+### Meeting with key informant 1- Mayra Monir on February 9th, 2022
+**Issues with current navigation tool**
+* It is not user friendly.
+* It takes too much time to find contacts/referrals 
 
- 
+**Improvements suggested for web application **
+* Timestamp of when the database was last updated
+* Suggestion box to add contacts/referrals to the database
+* Search contact by keyword
+
