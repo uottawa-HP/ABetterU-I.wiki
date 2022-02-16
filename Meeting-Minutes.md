@@ -64,7 +64,7 @@
 **Improvements suggested for web application **
 * Adding last updated timestamp on each resource 
 
-### Meeting with key informant Jennifer on February 14th, 2022
+### Meeting with key informant Jennifer on February 15th, 2022
 **Improvements suggested for web application **
 * Import data from SmartSheet to database
 * Display dashboard to visualize how often resources are viewed 
