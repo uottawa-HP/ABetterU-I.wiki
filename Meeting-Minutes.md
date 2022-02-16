@@ -40,3 +40,40 @@
 * Suggestion box to add contacts/referrals to the database
 * Search contact by keyword
 
+### Meeting with key informant 2- Brianna on February 10th, 2022
+* Does not currently use the database navigation tool
+* Would use the database application tool if it is mored user friendly to find resources 
+
+### Meeting with key informant 3- Rana on February 10th, 2022
+* Currently uses the database navigation tool for the chat (to send resources to student inquiring in the chat)
+**Improvements suggested for web application **
+* Application to be compatible with a mobile. 
+* Ability to filter per program.
+* Adding timestamp to resources to know their accuracy 
+
+### Meeting 4 with Jennifer, Jaclyne, Gianne and Stacey February 11th, 2022
+* Discussed different features suggested during the requirement elicitation interviews. 
+* Discussed what specific questions to ask key informants during next week's interviews. 
+* Reiterated the project scope to get further clarifications. 
+* Discussed the integration of SmartSheet and Firebase: Try to integrate SmartSheet to Firebase so back-end users (Admin) don't have to learn a new tool.
+* Discussed single sign-in : TBD after Jennifer's meeting with IT in 2 weeks. 
+
+
+### Meeting with key informant Gianne on February 14th, 2022
+* Presented an overview of SmartSheet
+**Improvements suggested for web application **
+* Adding last updated timestamp on each resource 
+
+### Meeting with key informant Jennifer on February 14th, 2022
+**Improvements suggested for web application **
+* Import data from SmartSheet to database
+* Display dashboard to visualize how often resources are viewed 
+
+### Meeting with key informants Stacey and Muriel on February 16th, 2022
+**Improvements suggested for web application **
+* Adding filters to database: On-campus vs off-campus, free vs cost, language, health category
+* Add timestamp to each resource to know when it was last updated. 
+
+
+
+
