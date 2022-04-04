@@ -74,6 +74,52 @@
 * Adding filters to database: On-campus vs off-campus, free vs cost, language, health category
 * Add timestamp to each resource to know when it was last updated. 
 
+### Meeting with Jennifer and Stacey on February 18th, 2022
+**Presented all the feedback and requirements elicited during the meeting with the key informants
+**Decided to prioritize filters and connecting the SmartSheet API to the application 
+**The rest of the requirements will be worked on during the fall semester
+
+### Meeting within the team on February 21st, 2022
+**Split up the roles to work on during the reading week 
+**Prioritize researching and trying to connect the SmartSheet API  
+
+### Meeting within the team on February 25th, 2022
+**Update the team on what we worked on during the week
+**Discussed the troubles of connecting the SmartSheet API such as not being able to find documentation on how to connect it to Angular
+  
+
+### Meeting within the team on March 4th, 2022
+**Update the team on what we worked on during the week
+**Discussed planning to meet with SmartSheet representative to ask questions about connectivity 
+
+### Meeting with Adrien on March 9th, 2022
+***Adrien is currently working on a previous Capstone project 
+***He walked us through some code that could. help us connect the API SmartSheet to our application
+
+### Meeting within the team on March 11th, 2022
+**Update the team on what we worked on during the week
+**Went over some of the code that was provided to us by Adrien. 
+***We tried understanding how it could be applied to our code however we kept getting some errors
+
+### Meeting within the team on March 21st, 2022
+**Update the team on what we worked on during the previous week
+***Continued working together on connecting the Smartsheet API and were able to resolve most of the errors
+***We managed to retrieve the data from SmartSheet, but could not get the proper JSON formatting.
+
+### Meeting within the team on March 22nd, 2022
+***Continued working together on connecting the Smartsheet API 
+***We managed fix the JSON formatting issue
+
+
+### Meeting with Jennifer and Stacey on April 1st, 2022
+**Demo of the application was presented
+**We received some feedback in terms of how to proceed in the fall: 
+*Meet with all the key informants to get feedback on the application so far
+**We will be meeting next week to finalize things for the semester and discuss where to pick up in the fall
+
+
+
+
 
 
 
