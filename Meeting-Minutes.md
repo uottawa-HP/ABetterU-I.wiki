@@ -75,13 +75,13 @@
 * Add timestamp to each resource to know when it was last updated. 
 
 ### Meeting with Jennifer and Stacey on February 18th, 2022
-**Presented all the feedback and requirements elicited during the meeting with the key informants
-**Decided to prioritize filters and connecting the SmartSheet API to the application 
-**The rest of the requirements will be worked on during the fall semester
+* Presented all the feedback and requirements elicited during the meeting with the key informants
+* Decided to prioritize filters and connecting the SmartSheet API to the application 
+* The rest of the requirements will be worked on during the fall semester
 
 ### Meeting within the team on February 21st, 2022
-**Split up the roles to work on during the reading week 
-**Prioritize researching and trying to connect the SmartSheet API  
+* Split up the roles to work on during the reading week 
+* Prioritize researching and trying to connect the SmartSheet API  
 
 ### Meeting within the team on February 25th, 2022
 * Update the team on what we worked on during the week
