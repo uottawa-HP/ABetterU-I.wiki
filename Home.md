@@ -22,16 +22,16 @@ Welcome to the ABetterU-I wiki!
 * Week 5 - Develop first iteration/Meet with project leads for questions/feedback
 * Week 6 - Develop first iteration/Meet with project leads for questions/feedback
 * Week 7 - Develop first iteration/Meet with project leads for questions/feedback
-* Week 8 - Testing/Meet with project leads for first iteration demo
-* Week 9 - Develop second iteration/Meet with project leads for questions/feedback
-* Week 10 - Develop second iteration/Meet with project leads for questions/feedback
-* Week 11 - Internal Testing/Meet with project leads for second iteration demo
-* Week 12 - Focus Group / User Testing
-* Week 13 - Improving the security of web application
+* Week 8 - Meet with SmartSheet representative/ work on integration of SmartSheet to the application
+* Week 9 - Meet with team member working on previous Capstone project / work on integration of SmartSheet to the application
+* Week 10 - Integration of SmartSheet to the application
+* Week 11 - Integration of SmartSheet to the application
+* Week 12 - Cleaning up code, adding comments and working on the UI
+* Week 13 - Meet with Clients to present Demo of the application
 * Week 14 - Presentation
 
 **Fall 2022**
-* Week 1 - Make changes to product/develop second iteration
+* Week 1 - Focus Group / User Testing
 * Week 2 - Meet with project leads for feedback
 * Week 3 - Make the project minimal viable
 * Week 4 - Propose some feature 
