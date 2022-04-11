@@ -8,10 +8,10 @@ Welcome to the ABetterU-I wiki!
 	The goal of the Health and Wellness Database Application is to digitize and optimize the current process for searching for third party resources and referrals. The application is meant to help the following stakeholders: Case Management, Health Promotion, Counselling and the Campus Student Health and Wellness Centre (Clinical) at the University of Ottawa. The application will require an innovative approach to simplify the current searching of resources process in order for staff members and volunteers to allocate their time into helping students and staff.
 
 **Team members and Roles:**
-1. Farid Bouda - Co-Lead Developer/Business Analyst
-2. Ethan Tsui - Co-Project Manager/QA
-3. Stephanie Jazzar - Co-Project Manager/QA
-4. Marla Jazzar - Co-Lead Developer/Architect/Business Analyst
+1. Farid Bouda - Firebase and User Administrator 
+2. Ethan Tsui - Architect Lead and Back-End Developer
+3. Stephanie Jazzar - Project Lead and Front-End Developer
+4. Marla Jazzar - UI Prototyping and Scrum Master
 
 **Timeline:**
 
