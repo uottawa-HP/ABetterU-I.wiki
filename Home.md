@@ -44,7 +44,7 @@ Welcome to the ABetterU-I wiki!
 * Week 11- Demo
 
 **Expected/anticipated architecture:**
-![Architecture_Schema](https://github.com/ethantsui10/ABetterU-I/blob/main/Images/Architecture_Schema_Expected.PNG)
+![Architecture_Schema](https://github.com/ethantsui10/ABetterU-I/main/Images/UpdatedArchitecture.PNG)
 
 **Anticipated Risks (Engineering Challenges, etc.)**
 * Complexity in the UI (TBD)
