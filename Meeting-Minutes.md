@@ -118,6 +118,15 @@
 * We will be meeting next week to finalize things for the semester and discuss where to pick up in the fall
 
 
+### Meeting with Gianne on September 15h, 2022
+* Updated the client on our plans for the semester 
+* We received some feedback in terms of what requirements prioritize 
+* Decided on our meetings for the duration of the semester
+
+
+### Meeting with Jennifer, Stacey, Gianne, and Adrien on October 3rd, 2022
+* Presented prototypes to the team  and got feedback 
+* We received some feedback in terms of what requirements prioritize 
 
 
 
